@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071c1a">
+  <title>ORIGIN TRANSLATE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brandmark">O</div>
+      <div><div class="brand">ORIGIN <span>TRANSLATE</span></div><small>LIVE VOICE TRANSLATOR</small></div>
+      <div class="live"><i></i> LIVE</div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">PAHAMI SETIAP PERCAKAPAN</p>
+      <h1>Bahasa berbeda,<br><em>tetap terhubung.</em></h1>
+      <p class="sub">Dengarkan percakapan dan tampilkan terjemahannya dalam Bahasa Indonesia.</p>
+    </section>
+
+    <section class="language-row">
+      <div class="lang-card"><small>BAHASA SUMBER</small><strong id="sourceLang">Deteksi otomatis</strong><span>Jawa diprioritaskan</span></div>
+      <div class="swap">⇢</div>
+      <div class="lang-card"><small>TERJEMAHKAN KE</small><strong>Indonesia</strong><span>Bahasa tujuan</span></div>
+    </section>
+
+    <section class="listen-panel">
+      <div class="status" id="status">Siap mendengarkan</div>
+      <button id="listenBtn" class="mic-button" aria-label="Mulai mendengarkan"><span class="mic">🎙</span></button>
+      <strong id="listenLabel">Mulai mendengarkan</strong>
+      <p>Izinkan akses mikrofon saat diminta browser.</p>
+      <div class="wave" id="wave"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+      <button id="stopBtn" class="stop" disabled>Hentikan</button>
+    </section>
+
+    <section class="result">
+      <div class="section-head"><span>UCAPAN TERDETEKSI</span><button id="clearBtn">Hapus</button></div>
+      <div class="speech" id="heard">Ucapan yang dikenali akan muncul di sini…</div>
+      <div class="section-head translated-head"><span>HASIL BAHASA INDONESIA</span><button id="speakBtn" disabled>🔊 Dengarkan</button></div>
+      <div class="translation" id="translated">Terjemahan akan muncul di sini.</div>
+      <div class="notice" id="notice">Mode prototipe: dukungan pengenalan Bahasa Jawa dan deteksi otomatis bergantung pada browser serta layanan bahasa yang terpasang.</div>
+    </section>
+
+    <section class="history">
+      <div class="section-head"><span>RIWAYAT PERCAKAPAN</span><button id="clearHistory">Bersihkan</button></div>
+      <div id="historyList" class="history-list">Belum ada riwayat.</div>
+    </section>
+    <footer>ORIGIN TRANSLATE <span>•</span> Dibuat untuk menghubungkan bahasa</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
